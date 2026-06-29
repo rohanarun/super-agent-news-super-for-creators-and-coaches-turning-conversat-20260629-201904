@@ -1,0 +1,26 @@
+{
+  "citations": [
+    "[blog.google](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjllUkZKb0szb0oyXzd5NnNVdGlQZk9PYmNkWlQyU3VkdGpNNGFhaVVoRGdOaFB1dDNRbUVrMWRzdFRnc3JBZlZZUThFeHdjQTljTW1oVnJPU1p6MDU2b2lZQ2tsV0I5Q2NSeWdhd09FV0plYTB3NmdTRlZVbHlQQ3gzazZpOVYzMWV4QjQ4S0xnT0tickhIZVMzcTVWMjVOQ2xpS2dOZTFXUms4LTJ0Y2s0YU0?oc=5)",
+    "[searchenginejournal.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVJoRjFoQjUzdGpSQlNUNUZmQTBUUzBnRkFqZUl2N0N6SkxaS3kzTmR1cUZDZFJ3cEsxcjFYQXVWYmh2RU56UEhlLVpZS2JQcE5WRmg1LXRGRUJUVmxMeWdnTlRkQjNNNzVCTThETk8zRW5qMnRlUnZGRjZWUFRPeVA3RVVtcDQtTklUWTk4T2NLOE1VWG9YVjdrM1BjMW1kd1JQZndaQy1PTURSUUg1eHcwV1NlRFBJOVR3SkpkeTZYX3lMT2c?oc=5)",
+    "[alm.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVlMUHR5YkM3QkpZSWcxZ2Qyb1BiZ19rYVZudHVlQjFzQmxJZEkwb1I4NTZsUjBGRmoxdmZ5OVFlOV81MUw2bHVJa1U4bURpTVd6LXd6RlQ5QklhWkxxYlcwSm83UDU1Rkl0SkxudEg3Wm1WNmQ4OEtBT3lDMEFRQjc3Smc4UlpxMG44bWZiUmRXdw?oc=5)",
+    "[tradingview.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVThMNHppT2p3cVd0SXVwQnIxUkpNTFNEMVBxSjJUdVFwODludTNzQTF0YXN4T3hLRXhONC1mUUZfZ1Z6NWZaZzdqYVB4Zm1oNGJhRzF1b0RKS0Fnb3pLZkRsWFQ5dk1NSzlqTFB5bUhWTUl6aWlTVWFPOGNRRi05OWluYjN5ZWYwN0hfcU1odXczTGtEdEdDWDBuQTFUMEVPS3NCa3VONzg5RVRQWkt1XzdkOFZ5Z1BXelE?oc=5)",
+    "[time.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFhpNHE1WklTbnVyR0tGR3c4OG1OdWxfeUJSQVZya1dTWXVzVnNQY3RSay1xQkZwc3hKRjMzblEwOVpiMXVhWHR4ZVJTUXdZRWl6dWQ5UUdxZGd1MDA1RUpMUV9LWTNnRWo1M0dCSlYtUnYyN2lqMFFzUXU2d0lET2wzdC1HeVlxR29BQzh1U1lRS0psREM0NmNsdURURUk?oc=5)"
+  ],
+  "design_plan": "RNG(seed=42) chose cinematic centered hero + creator workflow bento. AIDA: Attention (hero video), Interest (conversation\u2192content ops), Desire (computer-use cache savings), Action (black pill CTA). Hero math: max-width 1120px, 2\u20133 lines. Bento density proof: CSS grid-auto-flow:dense present. Label sweep: creators/coaches language only. Button contrast: ink on paper, WCAG-friendly. GSAP guarded.",
+  "generated_at": "2026-06-29T20:19:11.767696+00:00",
+  "headline": "Super for creators and coaches turning conversations into content and operations",
+  "site_brief": {
+    "audience": "creators and coaches turning conversations into content and operations",
+    "goal": "Create a conversion-focused landing page for this audience. Tie current market evidence to pain points, then show how Super can operate apps and reuse a computer-use cache for repeated work.",
+    "kind": "niche_landing",
+    "queries": [
+      "creators and coaches turning conversations into content and operations AI assistant",
+      "creators and coaches turning conversations into content and operations personal AI agent",
+      "computer use AI agent",
+      "AI workflow automation"
+    ],
+    "slug": "super-for-creators-and-coaches-turning-conversations-into",
+    "title": "Super for creators and coaches turning conversations into content and operations"
+  },
+  "summary": "A conversion-focused landing page for creators and coaches who want a personal AI agent that can operate real apps, reuse a computer-use cache, and turn calls, DMs, and workshops into repeatable content and operations."
+}
